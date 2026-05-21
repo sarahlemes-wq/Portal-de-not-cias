@@ -1,0 +1,146 @@
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #222;
+    line-height: 1.6;
+}
+
+
+header{
+    background-color: #006400;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1{
+    margin-bottom: 10px;
+    font-size: 36px;
+}
+
+
+nav{
+    margin-top: 10px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover{
+    color: yellow;
+}
+
+
+main{
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+
+section h2{
+    color: #006400;
+    margin-bottom: 25px;
+    font-size: 30px;
+}
+
+
+article{
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+
+article h3{
+    color: #f4f4f;
+    margin-bottom: 10px;
+    font-size: 24px;
+}
+
+
+article time{
+    font-weight: bold;
+    color:#f4f4f;
+}
+
+
+article p{
+    margin-top: 15px;
+}
+
+
+figure{
+    margin: 20px 0;
+    text-align: center;
+}
+
+figure img{
+    width: 100%;
+    border-radius: 10px;
+}
+
+
+figcaption{
+    margin-top: 8px;
+    font-size: 14px;
+    color: #666;
+}
+
+
+mark{
+    background-color: yellow;
+    padding: 2px 4px;
+}
+
+
+details{
+    margin-top: 15px;
+    background-color: #f0f0f0;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+summary{
+    cursor: pointer;
+    font-weight: bold;
+    color: #006400;
+}
+
+
+aside{
+    background-color: white;
+    padding: 20px;
+    border-left: 6px solid #006400;
+    border-radius: 10px;
+    margin-top: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+aside h3{
+    color: #006400;
+    margin-bottom: 10px;
+}
+
+
+footer{
+    background-color: #006400;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
